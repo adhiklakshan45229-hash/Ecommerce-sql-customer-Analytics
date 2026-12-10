@@ -88,4 +88,4 @@ The sample payment amounts are seeded for demonstration. In a production system,
 "I designed a normalized e-commerce database in MySQL with seven related tables for customers, products, categories, orders, order items, payments and reviews. I used primary and foreign keys, constraints and indexes to maintain data integrity. Then I wrote analytical SQL using joins, CTEs, subqueries and window functions to calculate customer lifetime value, monthly revenue growth, repeat customers, category performance and product rankings. I also created reusable views for customer and monthly sales summaries."
 
 ## Author
-Add your name, GitHub profile and project date here before publishing.
+Adhik Lakshan S S
